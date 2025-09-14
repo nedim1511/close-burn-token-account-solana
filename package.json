@@ -1,0 +1,14 @@
+{
+  "name": "unclaimed-sol-npm-sdk-demo",
+  "version": "1.0.0",
+  "description": "Demo on how to easily burn and close token accounts on Solana using web3js",
+  "main": "src/index.mjs",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "@solana/web3.js": "^1.98.4",
+    "@unclaimedsol/spl-burn-close-sdk": "^1.0.0",
+    "bs58": "^6.0.0"
+  }
+}
